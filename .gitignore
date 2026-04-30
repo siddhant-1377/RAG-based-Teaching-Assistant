@@ -1,0 +1,11 @@
+audios/*
+jsons/*
+videos/*
+whisper/*
+embeddings.joblib
+final.json
+output.json
+prompt.txt
+response.txt
+_pycache_/
+ffmpeg-master-latest-win64-gpl-shared/
